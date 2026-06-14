@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Elegant Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="logo">Elegant<span>Design</span></div>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="cta" href="#contact">Get Started</a>
+    </nav>
+
+    <div class="hero container">
+      <h1>Beautiful web design made simple</h1>
+      <p>Handcrafted UI elements, modern layouts, and subtle animations.</p>
+      <a class="btn" href="#features">Explore</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="features" class="section container">
+      <h2 class="section-title">Features</h2>
+      <div class="grid features-grid">
+        <article class="card">
+          <div class="icon">🎨</div>
+          <h3>Design Focused</h3>
+          <p>Polished components, thoughtful spacing, and a clear type scale.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">⚡</div>
+          <h3>Performance</h3>
+          <p>Lightweight CSS, responsive images, and fast interactions.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">🔒</div>
+          <h3>Accessible</h3>
+          <p>Contrast and navigation that work for real people.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2 class="section-title container">Gallery</h2>
+      <div class="container gallery-grid">
+        <div class="thumb" style="--bg: linear-gradient(135deg,#ffd89b,#19547b)"></div>
+        <div class="thumb" style="--bg: linear-gradient(135deg,#a1c4fd,#c2e9fb)"></div>
+        <div class="thumb" style="--bg: linear-gradient(135deg,#fbc2eb,#a6c1ee)"></div>
+        <div class="thumb" style="--bg: linear-gradient(135deg,#ffecd2,#fcb69f)"></div>
+        <div class="thumb" style="--bg: linear-gradient(135deg,#cfd9df,#e2ebf0)"></div>
+        <div class="thumb" style="--bg: linear-gradient(135deg,#fdfbfb,#ebedee)"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container contact">
+      <h2 class="section-title">Let's build something</h2>
+      <form class="contact-form">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <textarea name="message" rows="5" placeholder="Message"></textarea>
+        <button class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Elegant Design. Crafted with care.</p>
+    </div>
+  </footer>
+</body>
+</html>
